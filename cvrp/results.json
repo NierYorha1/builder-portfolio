@@ -1,0 +1,660 @@
+{
+  "environment": {
+    "python": "3.12.13 (main, Apr 14 2026, 14:31:26) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26100-SP0",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel"
+  },
+  "data_sha256": "d0cfbc49eb3008d7b0e2c16a6c73b50a4b07184cb39091460d13b3d3d410e536",
+  "solver_sha256": "45ea209735a973091a19036c4b434b3645ba3c35f0f1977895fd548990869d17",
+  "parameters": {
+    "tabu_tenure": 10,
+    "max_iterations": 1000,
+    "max_no_improvement": 100
+  },
+  "solve_wall_seconds": 24.979418900000383,
+  "iterations_run": 141,
+  "best_found_iteration": 41,
+  "stop_reason": "no_improvement_limit",
+  "baseline": {
+    "valid": true,
+    "customers": 130,
+    "vehicles": 13,
+    "total_demand": 3722.0,
+    "vehicle_lower_bound": 13,
+    "distance": 3081.659,
+    "fixed_cost": 450,
+    "objective": 3531.659,
+    "details": [
+      {
+        "route": [
+          13,
+          83,
+          104,
+          63,
+          25,
+          107,
+          33
+        ],
+        "load": 297.0,
+        "distance": 54.014,
+        "distance_units": 54014
+      },
+      {
+        "route": [
+          31,
+          65,
+          20,
+          125,
+          49,
+          75,
+          67,
+          3,
+          98,
+          21,
+          118,
+          35,
+          8,
+          84
+        ],
+        "load": 299.0,
+        "distance": 231.508,
+        "distance_units": 231508
+      },
+      {
+        "route": [
+          109,
+          123,
+          81,
+          5,
+          85,
+          46,
+          77,
+          64,
+          103,
+          2,
+          115,
+          94,
+          16,
+          122
+        ],
+        "load": 300.0,
+        "distance": 198.186,
+        "distance_units": 198186
+      },
+      {
+        "route": [
+          91,
+          66,
+          40,
+          10,
+          55,
+          57,
+          30,
+          15,
+          128
+        ],
+        "load": 296.0,
+        "distance": 114.769,
+        "distance_units": 114769
+      },
+      {
+        "route": [
+          19,
+          59,
+          48,
+          111,
+          126,
+          32,
+          61,
+          37,
+          1,
+          41,
+          51,
+          72
+        ],
+        "load": 296.0,
+        "distance": 171.206,
+        "distance_units": 171206
+      },
+      {
+        "route": [
+          24,
+          18,
+          17,
+          38,
+          44,
+          101,
+          76,
+          14,
+          22,
+          124,
+          50,
+          26,
+          93
+        ],
+        "load": 295.0,
+        "distance": 243.608,
+        "distance_units": 243608
+      },
+      {
+        "route": [
+          102,
+          56,
+          69,
+          100,
+          116,
+          23,
+          88,
+          43
+        ],
+        "load": 294.0,
+        "distance": 162.821,
+        "distance_units": 162821
+      },
+      {
+        "route": [
+          27,
+          4,
+          29,
+          97,
+          71,
+          68,
+          86,
+          114,
+          108,
+          95,
+          120,
+          89,
+          60
+        ],
+        "load": 300.0,
+        "distance": 221.313,
+        "distance_units": 221313
+      },
+      {
+        "route": [
+          90,
+          36,
+          130,
+          127,
+          34,
+          39,
+          99,
+          79,
+          105,
+          129,
+          112
+        ],
+        "load": 299.0,
+        "distance": 290.978,
+        "distance_units": 290978
+      },
+      {
+        "route": [
+          92,
+          28,
+          54,
+          78,
+          106,
+          6,
+          73,
+          9,
+          12,
+          80,
+          87
+        ],
+        "load": 296.0,
+        "distance": 220.876,
+        "distance_units": 220876
+      },
+      {
+        "route": [
+          62,
+          82,
+          47,
+          45,
+          113,
+          11,
+          58
+        ],
+        "load": 290.0,
+        "distance": 339.78,
+        "distance_units": 339780
+      },
+      {
+        "route": [
+          70,
+          42,
+          110,
+          96,
+          119,
+          52,
+          121,
+          53
+        ],
+        "load": 276.0,
+        "distance": 499.293,
+        "distance_units": 499293
+      },
+      {
+        "route": [
+          7,
+          74,
+          117
+        ],
+        "load": 184.0,
+        "distance": 333.307,
+        "distance_units": 333307
+      }
+    ]
+  },
+  "final": {
+    "valid": true,
+    "customers": 130,
+    "vehicles": 13,
+    "total_demand": 3722.0,
+    "vehicle_lower_bound": 13,
+    "distance": 2660.189,
+    "fixed_cost": 450,
+    "objective": 3110.189,
+    "details": [
+      {
+        "route": [
+          13,
+          83,
+          104,
+          63,
+          107
+        ],
+        "load": 275.0,
+        "distance": 48.468,
+        "distance_units": 48468
+      },
+      {
+        "route": [
+          31,
+          65,
+          20,
+          125,
+          49,
+          75,
+          67
+        ],
+        "load": 194.0,
+        "distance": 74.349,
+        "distance_units": 74349
+      },
+      {
+        "route": [
+          109,
+          123,
+          122,
+          14,
+          94,
+          115,
+          2,
+          103,
+          64,
+          77,
+          46,
+          85,
+          5,
+          81
+        ],
+        "load": 297.0,
+        "distance": 190.789,
+        "distance_units": 190789
+      },
+      {
+        "route": [
+          91,
+          40,
+          10,
+          55,
+          57,
+          118,
+          15,
+          128,
+          30
+        ],
+        "load": 297.0,
+        "distance": 111.141,
+        "distance_units": 111141
+      },
+      {
+        "route": [
+          19,
+          48,
+          111,
+          126,
+          32,
+          61,
+          1,
+          37,
+          66,
+          25
+        ],
+        "load": 294.0,
+        "distance": 116.387,
+        "distance_units": 116387
+      },
+      {
+        "route": [
+          24,
+          18,
+          44,
+          17,
+          38,
+          101,
+          76,
+          127,
+          22,
+          124,
+          26,
+          50,
+          93
+        ],
+        "load": 297.0,
+        "distance": 254.526,
+        "distance_units": 254526
+      },
+      {
+        "route": [
+          102,
+          23,
+          116,
+          100,
+          69,
+          88,
+          43,
+          35,
+          33
+        ],
+        "load": 300.0,
+        "distance": 150.012,
+        "distance_units": 150012
+      },
+      {
+        "route": [
+          27,
+          4,
+          68,
+          71,
+          97,
+          86,
+          108,
+          84,
+          120,
+          95,
+          89,
+          9,
+          72,
+          92,
+          21
+        ],
+        "load": 291.0,
+        "distance": 197.761,
+        "distance_units": 197761
+      },
+      {
+        "route": [
+          90,
+          36,
+          130,
+          16,
+          114,
+          39,
+          99,
+          79,
+          105,
+          129,
+          112
+        ],
+        "load": 300.0,
+        "distance": 265.128,
+        "distance_units": 265128
+      },
+      {
+        "route": [
+          51,
+          28,
+          54,
+          60,
+          6,
+          73,
+          106,
+          78,
+          12,
+          80,
+          87,
+          3
+        ],
+        "load": 292.0,
+        "distance": 203.287,
+        "distance_units": 203287
+      },
+      {
+        "route": [
+          62,
+          82,
+          47,
+          45,
+          113,
+          11,
+          58,
+          41
+        ],
+        "load": 299.0,
+        "distance": 342.64,
+        "distance_units": 342640
+      },
+      {
+        "route": [
+          70,
+          96,
+          110,
+          119,
+          52,
+          121,
+          42,
+          8,
+          56,
+          98
+        ],
+        "load": 298.0,
+        "distance": 189.597,
+        "distance_units": 189597
+      },
+      {
+        "route": [
+          7,
+          74,
+          117,
+          53,
+          34,
+          29,
+          59
+        ],
+        "load": 288.0,
+        "distance": 516.104,
+        "distance_units": 516104
+      }
+    ]
+  },
+  "improvement_percent": 11.93405139057877,
+  "improvement_trace": [
+    {
+      "iteration": 0,
+      "cost": 3531.6590000000006
+    },
+    {
+      "iteration": 1,
+      "cost": 3407.637
+    },
+    {
+      "iteration": 2,
+      "cost": 3328.4089999999997
+    },
+    {
+      "iteration": 3,
+      "cost": 3298.2439999999997
+    },
+    {
+      "iteration": 4,
+      "cost": 3280.9669999999996
+    },
+    {
+      "iteration": 5,
+      "cost": 3272.046
+    },
+    {
+      "iteration": 6,
+      "cost": 3255.2639999999997
+    },
+    {
+      "iteration": 7,
+      "cost": 3243.1879999999996
+    },
+    {
+      "iteration": 8,
+      "cost": 3232.6429999999996
+    },
+    {
+      "iteration": 9,
+      "cost": 3224.672
+    },
+    {
+      "iteration": 10,
+      "cost": 3217.124
+    },
+    {
+      "iteration": 11,
+      "cost": 3209.7529999999997
+    },
+    {
+      "iteration": 12,
+      "cost": 3203.435
+    },
+    {
+      "iteration": 13,
+      "cost": 3195.606
+    },
+    {
+      "iteration": 14,
+      "cost": 3189.294
+    },
+    {
+      "iteration": 15,
+      "cost": 3183.8619999999996
+    },
+    {
+      "iteration": 16,
+      "cost": 3178.89
+    },
+    {
+      "iteration": 17,
+      "cost": 3174.12
+    },
+    {
+      "iteration": 18,
+      "cost": 3170.7529999999997
+    },
+    {
+      "iteration": 19,
+      "cost": 3167.9249999999997
+    },
+    {
+      "iteration": 20,
+      "cost": 3165.14
+    },
+    {
+      "iteration": 21,
+      "cost": 3162.399
+    },
+    {
+      "iteration": 22,
+      "cost": 3160.0389999999998
+    },
+    {
+      "iteration": 23,
+      "cost": 3156.864
+    },
+    {
+      "iteration": 24,
+      "cost": 3150.842
+    },
+    {
+      "iteration": 25,
+      "cost": 3142.442
+    },
+    {
+      "iteration": 26,
+      "cost": 3140.513
+    },
+    {
+      "iteration": 27,
+      "cost": 3139.1589999999997
+    },
+    {
+      "iteration": 28,
+      "cost": 3132.5069999999996
+    },
+    {
+      "iteration": 29,
+      "cost": 3126.2650000000003
+    },
+    {
+      "iteration": 30,
+      "cost": 3121.951
+    },
+    {
+      "iteration": 31,
+      "cost": 3119.1040000000003
+    },
+    {
+      "iteration": 32,
+      "cost": 3117.4039999999995
+    },
+    {
+      "iteration": 33,
+      "cost": 3116.053
+    },
+    {
+      "iteration": 34,
+      "cost": 3113.862
+    },
+    {
+      "iteration": 35,
+      "cost": 3112.544
+    },
+    {
+      "iteration": 36,
+      "cost": 3111.443
+    },
+    {
+      "iteration": 37,
+      "cost": 3110.969
+    },
+    {
+      "iteration": 38,
+      "cost": 3110.6590000000006
+    },
+    {
+      "iteration": 39,
+      "cost": 3110.4120000000003
+    },
+    {
+      "iteration": 40,
+      "cost": 3110.2070000000003
+    },
+    {
+      "iteration": 41,
+      "cost": 3110.1890000000003
+    }
+  ],
+  "limitations": [
+    "Single supplied instance, single run",
+    "Best-found solution, not a proven global optimum",
+    "Wall time applies only to this machine and implementation"
+  ]
+}

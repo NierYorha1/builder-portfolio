@@ -1,0 +1,4 @@
+2026-11-26 本次本地复测：
+AI助手精选模块：node --test，12项通过、0失败。
+CVRP：python -m unittest -v test_vrp，6项通过、0失败。
+本次未重新执行完整求解或真实微信/API调用。
